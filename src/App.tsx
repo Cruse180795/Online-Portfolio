@@ -1,10 +1,30 @@
+/* Type Imports */
+import type { SocialLink } from "./types";
+
+/* Section Imports */
+import Footer from "./components/layout/Footer";
+
+/* Icon Imports */
+import FrontendMentorIcon from "./components/icons/FrontendMentorIcon";
+import GitHubIcon from "./components/icons/GitHubIcon";
+
+/* Global Props */
+const socials: SocialLink[] = [
+  {
+    name: "Frontend Mentor",
+    href: "https://www.frontendmentor.io/profile/Cruse180795",
+    icon: FrontendMentorIcon,
+  },
+  { name: "GitHub", href: "https://github.com/Cruse180795", icon: GitHubIcon },
+];
+
 export default function App() {
   return (
     <div className="flex flex-col min-h-dvh">
       <header>Navigation</header>
 
-      <main className="flex-1 mt-10 space-y-10">
-        <section className="bg-blue-200 space-y-4 p-2">
+      <main className="flex-1 my-10 space-y-10 px-4">
+        <section className="space-y-4 p-2">
           <h2>About Section</h2>
           <p>
             Lorem ipsum dolor sit amet consectetur, adipisicing elit. Accusantium porro esse architecto unde
@@ -36,7 +56,7 @@ export default function App() {
           </p>
         </section>
 
-        <section className="bg-green-200 space-y-4 p-2">
+        <section className="space-y-4 p-2">
           <h2>Projects Section</h2>
           <p className="leading-7">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, nam voluptatem? Quaerat non quos
@@ -66,7 +86,7 @@ export default function App() {
           </p>
         </section>
 
-        <section className="bg-red-200 space-y-4 p-2">
+        <section className="space-y-4 p-2">
           <h2>Contact Me Section</h2>
           <p>
             Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sit laboriosam quia iure fugit minus
@@ -98,16 +118,7 @@ export default function App() {
         </section>
       </main>
 
-      <footer className="bg-black text-white p-2">
-        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad saepe nulla sed rem velit suscipit
-        eveniet fugiat non deserunt, tempora asperiores! Ratione facilis suscipit vitae et optio architecto
-        voluptatum natus a distinctio ad in, accusamus laboriosam excepturi ut amet ipsam, similique
-        doloremque aperiam aliquam voluptatibus vel officia consectetur, consequuntur pariatur? Perferendis
-        dignissimos deleniti non nulla eius totam, sed temporibus labore voluptate porro nostrum asperiores
-        quod ducimus veniam accusamus, harum officiis velit dolorem. Rerum velit aperiam enim, labore
-        eveniet error similique at ratione ipsa asperiores illo quae sed voluptatem eaque adipisci earum ex,
-        repellendus itaque voluptate! Quia commodi officia placeat qui.
-      </footer>
+      <Footer />
     </div>
   );
 }
