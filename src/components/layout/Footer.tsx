@@ -34,7 +34,7 @@ export default function Footer() {
           <a
             href="#top"
             aria-label="Back to top"
-            className="px-4 py-2 rounded-xl bg-dracula-current/70 hover:bg-dracula-purple hover:text-dracula-darker text-dracula-fg text-xs font-semibold transition-all duration-500 flex items-center space-x-1.5"
+            className="px-4 py-2 squircle bg-dracula-current/70 hover:bg-dracula-purple hover:text-dracula-darker text-dracula-fg text-xs font-semibold transition-all duration-500 flex items-center space-x-1.5"
           >
             <span>Back to Top</span>
             <ArrowUpIcon className="size-4" />
